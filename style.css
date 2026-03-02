@@ -1,5 +1,5 @@
 body{
-font-family: Arial;
+font-family:Arial;
 background:#f4f6f8;
 display:flex;
 justify-content:center;
@@ -9,67 +9,34 @@ margin:0;
 }
 
 .container{
+width:400px;
 background:white;
 padding:20px;
-width:350px;
 border-radius:10px;
-box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+box-shadow:0 0 10px rgba(0,0,0,0.2);
 }
 
-h2{text-align:center;}
-
-.input-section{
-display:flex;
-gap:10px;
-}
-
-input{
-flex:1;
+.question{
+width:100%;
 padding:10px;
-border-radius:5px;
-border:1px solid #ccc;
-}
-
-button{
-padding:10px;
-border:none;
+margin-top:10px;
 background:#007bff;
 color:white;
-border-radius:5px;
+border:none;
 cursor:pointer;
+border-radius:5px;
 }
 
-button:hover{
-background:#0056b3;
-}
-
-ul{
-list-style:none;
-padding:0;
-margin-top:15px;
-}
-
-li{
+.answer{
+max-height:0;
+overflow:hidden;
+transition:max-height 0.4s ease;
 background:#eee;
-padding:10px;
-margin-bottom:8px;
-display:flex;
-justify-content:space-between;
-align-items:center;
+padding:0 10px;
 border-radius:5px;
 }
 
-.completed{
-text-decoration:line-through;
-opacity:0.6;
-}
-
-.delete{
-cursor:pointer;
-color:red;
-font-size:18px;
-}
-
-@media(max-width:500px){
-.container{width:90%;}
+.faq.active .answer{
+max-height:100px;
+padding:10px;
 }

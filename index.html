@@ -3,17 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>To Do List App</title>
+<title>FAQ Accordion</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="container">
-<h2>📝 My To-Do List</h2>
-<div class="input-section">
-<input type="text" id="taskInput" placeholder="Enter your task">
-<button onclick="addTask()">➕ Add</button>
+<h2>FAQ Section</h2>
+
+<div class="faq">
+<button class="question">What is Internship Duration?</button>
+<div class="answer">Internship duration is 2 months.</div>
 </div>
-<ul id="taskList"></ul>
+
+<div class="faq">
+<button class="question">How to Submit Project?</button>
+<div class="answer">Upload your project on GitHub and submit link.</div>
+</div>
+
+<div class="faq">
+<button class="question">Is Certificate Provided?</button>
+<div class="answer">Yes, after successful completion.</div>
+</div>
+
 </div>
 <script src="script.js"></script>
 </body>
